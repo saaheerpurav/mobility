@@ -1,0 +1,21 @@
+[functions.auth-signup]
+verify_jwt = false
+
+[functions.auth-login]
+verify_jwt = false
+
+[functions.user-profile]
+verify_jwt = true
+
+[functions.nfc-scan]
+verify_jwt = true
+
+[functions.chat-process]
+verify_jwt = true
+
+[functions.notifications-send]
+verify_jwt = true
+
+[functions.twilio-webhook]
+verify_jwt = false
+
